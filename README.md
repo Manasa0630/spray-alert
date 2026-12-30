@@ -34,54 +34,6 @@ Farmers register through a Telegram bot, share their plantation GPS location, re
 | Testing | Jest, Supertest |
 | Admin Dashboard | React 18, Vite, Tailwind CSS, React Router, Axios |
 
----
-
-## 3. Project Structure
-
-```text
-spray alert/
-├── backend/
-│   ├── src/
-│   │   ├── config/          # db.js, redis.js, env.js, sprayRules.js
-│   │   ├── models/          # Farmer.js, Alert.js, Admin.js
-│   │   ├── routes/          # farmerRoutes, alertRoutes, adminRoutes, dashboardRoutes
-│   │   ├── controllers/     # REST API handlers
-│   │   ├── services/        # weatherService, farmerService, notificationService
-│   │   ├── rules/           # sprayRulesEngine.js (pure domain logic)
-│   │   ├── bot/             # telegramBot.js + handlers/
-│   │   ├── notifications/   # notificationProvider.js, telegramProvider.js
-│   │   ├── templates/       # en.js, kn.js
-│   │   ├── queues/          # alertQueue.js, alertWorker.js
-│   │   ├── jobs/            # weatherCheckJob.js, scheduler.js (BullMQ Job Scheduler)
-│   │   ├── middleware/      # authMiddleware, errorMiddleware, validationMiddleware
-│   │   ├── scripts/         # seedAdmin.js
-│   │   ├── utils/           # dateUtils.js, logger.js, idempotency.js
-│   │   ├── app.js
-│   │   ├── server.js
-│   │   └── worker.js
-│   ├── tests/
-│   │   ├── fixtures/weatherForecasts.js
-│   │   ├── sprayRulesEngine.test.js
-│   │   ├── weatherService.test.js
-│   │   ├── notificationService.test.js
-│   │   └── integration.test.js
-│   ├── .env.example
-│   └── package.json
-├── admin/
-│   ├── src/
-│   │   ├── components/      # Navbar, Sidebar, StatCard, FarmerTable, AlertTable
-│   │   ├── pages/           # Login, Dashboard, Farmers, AlertHistory, FailedAlerts
-│   │   ├── services/api.js
-│   │   ├── context/AuthContext.jsx
-│   │   ├── App.jsx
-│   │   └── main.jsx
-│   ├── index.html
-│   └── package.json
-├── README.md
-└── .gitignore
-```
-
----
 
 ## 4. System Workflow
 
