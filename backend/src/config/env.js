@@ -14,6 +14,7 @@ const env = {
 
   MONGODB_URI: process.env.MONGODB_URI || '',
 
+  REDIS_URL: process.env.REDIS_URL || '',
   REDIS_HOST: process.env.REDIS_HOST || '127.0.0.1',
   REDIS_PORT: toInt(process.env.REDIS_PORT, 6379),
   REDIS_PASSWORD: process.env.REDIS_PASSWORD || undefined,
