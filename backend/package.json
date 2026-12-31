@@ -5,6 +5,7 @@
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",
+    "start:combined": "node src/startAll.js",
     "dev": "nodemon src/server.js",
     "worker": "node src/worker.js",
     "dev:worker": "nodemon src/worker.js",

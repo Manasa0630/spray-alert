@@ -1,0 +1,43 @@
+services:
+  - type: web
+    name: spray-alert-api
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm run start:combined
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: TELEGRAM_BOT_ENABLED
+        value: "true"
+      - key: TIMEZONE
+        value: Asia/Kolkata
+      - key: OPEN_METEO_BASE_URL
+        value: https://api.open-meteo.com/v1/forecast
+      - key: WEATHER_CHECK_INTERVAL_MINUTES
+        value: "60"
+      - key: MAX_FORECAST_AGE_HOURS
+        value: "3"
+      - key: SPRAY_INTERVAL_DAYS
+        value: "40"
+      - key: SPRAY_LOOKAHEAD_DAYS
+        value: "7"
+      - key: DRY_WINDOW_NOTIFICATION_INTERVAL_DAYS
+        value: "3"
+      - key: NO_WINDOW_REMINDER_INTERVAL_DAYS
+        value: "3"
+      - key: JWT_EXPIRES_IN
+        value: 1d
+      - key: MONGODB_URI
+        sync: false
+      - key: REDIS_URL
+        sync: false
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: CORS_ORIGIN
+        sync: false
